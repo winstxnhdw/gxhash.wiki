@@ -39,13 +39,13 @@
 	</style>
 	<circle r="1e5" class="poloto_background" fill="white"/>
 	<g id="poloto_plot0" class="poloto_plot poloto_imgs poloto_histo poloto0 poloto_fill">
-		<rect x="150.00" y="356.67" width="177.8121475753182" height="20"/>
-		<rect x="150.00" y="323.33" width="240.35312187276133" height="20"/>
-		<rect x="150.00" y="290.00" width="252.2470752945602" height="20"/>
-		<rect x="150.00" y="256.67" width="260.5466822890972" height="20"/>
-		<rect x="150.00" y="223.33" width="292.4803572046658" height="20"/>
-		<rect x="150.00" y="190.00" width="398.01016413770014" height="20"/>
-		<rect x="150.00" y="156.67" width="468.1957489910251" height="20"/>
+		<rect x="150.00" y="356.67" width="185.1502127847325" height="20"/>
+		<rect x="150.00" y="323.33" width="247.87007090178633" height="20"/>
+		<rect x="150.00" y="290.00" width="259.03512738470704" height="20"/>
+		<rect x="150.00" y="256.67" width="265.3091708523535" height="20"/>
+		<rect x="150.00" y="223.33" width="300.44252040925704" height="20"/>
+		<rect x="150.00" y="190.00" width="395.2998980928812" height="20"/>
+		<rect x="150.00" y="156.67" width="444.28436791313663" height="20"/>
 		<rect x="150.00" y="123.33" width="500" height="20"/>
 	</g>
 	<text class="poloto_text poloto_name poloto_title" x="400.00" y="37.50">64-bit hash with 64KiB payload</text>
@@ -73,22 +73,22 @@
 	</g>
 	<text class="poloto_text poloto_ticks poloto_x">
 		<tspan x="150.00" y="430.00">0</tspan>
-		<tspan x="287.96" y="430.00">5000</tspan>
-		<tspan x="425.92" y="430.00">10000</tspan>
-		<tspan x="563.88" y="430.00">15000</tspan>
+		<tspan x="294.82" y="430.00">5000</tspan>
+		<tspan x="439.63" y="430.00">10000</tspan>
+		<tspan x="584.45" y="430.00">15000</tspan>
 	</text>
 	<g class="poloto_imgs poloto_ticks poloto_x" stroke="black">
 		<line x1="150.00" x2="150.00" y1="400.00" y2="405.00"/>
-		<line x1="287.96" x2="287.96" y1="400.00" y2="405.00"/>
-		<line x1="425.92" x2="425.92" y1="400.00" y2="405.00"/>
-		<line x1="563.88" x2="563.88" y1="400.00" y2="405.00"/>
+		<line x1="294.82" x2="294.82" y1="400.00" y2="405.00"/>
+		<line x1="439.63" x2="439.63" y1="400.00" y2="405.00"/>
+		<line x1="584.45" x2="584.45" y1="400.00" y2="405.00"/>
 	</g>
 	<g class="poloto_grid poloto_x" stroke="black">
 		<line x1="150.00" x2="150.00" y1="400.00" y2="100.00"/>
-		<line x1="287.96" x2="287.96" y1="400.00" y2="100.00"/>
-		<line x1="425.92" x2="425.92" y1="400.00" y2="100.00"/>
-		<line x1="563.88" x2="563.88" y1="400.00" y2="100.00"/>
+		<line x1="294.82" x2="294.82" y1="400.00" y2="100.00"/>
+		<line x1="439.63" x2="439.63" y1="400.00" y2="100.00"/>
+		<line x1="584.45" x2="584.45" y1="400.00" y2="100.00"/>
 	</g>
-	<path class="poloto_imgs poloto_ticks poloto_x" stroke="black" style="stroke-dasharray:6.898000000000001;stroke-dashoffset:-0;" d=" M 150.00 400.00 L 650.00 400.00"/>
+	<path class="poloto_imgs poloto_ticks poloto_x" stroke="black" style="stroke-dasharray:7.240840000000001;stroke-dashoffset:-0;" d=" M 150.00 400.00 L 650.00 400.00"/>
 	<path class="poloto_imgs poloto_ticks poloto_y" stroke="black" d=" M 150.00 400.00 L 150.00 100.00"/>
 </svg>

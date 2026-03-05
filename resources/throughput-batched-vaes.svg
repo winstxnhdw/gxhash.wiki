@@ -40,31 +40,31 @@
 	</style>
 	<circle r="1e5" class="poloto_background" fill="white"/>
 	<g id="poloto_plot0" class="poloto_plot poloto_imgs poloto_line poloto0 poloto_stroke" fill="none" stroke="black">
-		<path d=" M 150.00 698.03 L 240.00 692.08 L 330.00 669.46 L 420.00 592.91 L 510.00 406.12 L 600.00 151.76 L 690.00 338.44 L 780.00 360.55 L 870.00 357.84 L 960.00 355.58 L 1050.00 379.16"/>
+		<path d=" M 150.00 697.28 L 240.00 689.21 L 330.00 658.60 L 420.00 561.12 L 510.00 375.92 L 600.00 150.71 L 690.00 348.63 L 780.00 358.81 L 870.00 366.70 L 960.00 356.59 L 1050.00 393.44"/>
 	</g>
 	<g id="poloto_plot1" class="poloto_plot poloto_imgs poloto_line poloto1 poloto_stroke" fill="none" stroke="black">
-		<path d=" M 150.00 696.95 L 240.00 687.83 L 330.00 655.93 L 420.00 555.82 L 510.00 342.85 L 600.00 100.00 L 690.00 335.09 L 780.00 333.92 L 870.00 192.65 L 960.00 160.27 L 1050.00 170.16"/>
+		<path d=" M 150.00 697.75 L 240.00 691.28 L 330.00 667.68 L 420.00 601.41 L 510.00 478.22 L 600.00 378.91 L 690.00 419.01 L 780.00 420.82 L 870.00 414.07 L 960.00 402.75 L 1050.00 424.13"/>
 	</g>
 	<g id="poloto_plot2" class="poloto_plot poloto_imgs poloto_line poloto2 poloto_stroke" fill="none" stroke="black">
-		<path d=" M 150.00 697.52 L 240.00 690.63 L 330.00 671.25 L 420.00 639.29 L 510.00 615.61 L 600.00 604.65 L 690.00 602.60 L 780.00 601.32 L 870.00 599.78 L 960.00 599.75 L 1050.00 600.07"/>
+		<path d=" M 150.00 697.53 L 240.00 690.91 L 330.00 671.66 L 420.00 638.38 L 510.00 611.66 L 600.00 601.05 L 690.00 598.69 L 780.00 596.35 L 870.00 595.82 L 960.00 595.76 L 1050.00 596.49"/>
 	</g>
 	<g id="poloto_plot3" class="poloto_plot poloto_imgs poloto_line poloto3 poloto_stroke" fill="none" stroke="black">
-		<path d=" M 150.00 697.70 L 240.00 690.98 L 330.00 668.17 L 420.00 609.70 L 510.00 527.36 L 600.00 479.19 L 690.00 474.22 L 780.00 469.95 L 870.00 467.81 L 960.00 462.91 L 1050.00 479.53"/>
+		<path d=" M 150.00 697.67 L 240.00 691.13 L 330.00 668.00 L 420.00 612.64 L 510.00 541.42 L 600.00 501.76 L 690.00 502.56 L 780.00 494.33 L 870.00 490.98 L 960.00 491.21 L 1050.00 498.77"/>
 	</g>
 	<g id="poloto_plot4" class="poloto_plot poloto_imgs poloto_line poloto4 poloto_stroke" fill="none" stroke="black">
-		<path d=" M 150.00 697.86 L 240.00 691.55 L 330.00 668.52 L 420.00 603.18 L 510.00 489.09 L 600.00 393.44 L 690.00 407.51 L 780.00 409.30 L 870.00 404.94 L 960.00 404.78 L 1050.00 424.04"/>
+		<path d=" M 150.00 697.59 L 240.00 690.63 L 330.00 666.91 L 420.00 606.66 L 510.00 517.52 L 600.00 469.18 L 690.00 475.26 L 780.00 472.43 L 870.00 465.78 L 960.00 463.23 L 1050.00 476.18"/>
 	</g>
 	<g id="poloto_plot5" class="poloto_plot poloto_imgs poloto_line poloto5 poloto_stroke" fill="none" stroke="black">
-		<path d=" M 150.00 697.78 L 240.00 691.32 L 330.00 669.36 L 420.00 615.73 L 510.00 547.75 L 600.00 511.10 L 690.00 505.53 L 780.00 500.15 L 870.00 497.28 L 960.00 497.41 L 1050.00 502.03"/>
+		<path d=" M 150.00 696.98 L 240.00 687.97 L 330.00 654.33 L 420.00 549.51 L 510.00 341.33 L 600.00 100.00 L 690.00 344.52 L 780.00 327.32 L 870.00 215.24 L 960.00 169.97 L 1050.00 188.48"/>
 	</g>
 	<g id="poloto_plot6" class="poloto_plot poloto_imgs poloto_line poloto6 poloto_stroke" fill="none" stroke="black">
-		<path d=" M 150.00 697.75 L 240.00 691.30 L 330.00 669.33 L 420.00 619.86 L 510.00 551.77 L 600.00 517.15 L 690.00 510.64 L 780.00 505.64 L 870.00 502.94 L 960.00 502.65 L 1050.00 508.13"/>
+		<path d=" M 150.00 697.65 L 240.00 690.87 L 330.00 668.09 L 420.00 614.85 L 510.00 544.85 L 600.00 508.54 L 690.00 505.99 L 780.00 501.23 L 870.00 497.53 L 960.00 496.78 L 1050.00 503.64"/>
 	</g>
 	<g id="poloto_plot7" class="poloto_plot poloto_imgs poloto_line poloto7 poloto_stroke" fill="none" stroke="black">
-		<path d=" M 150.00 697.41 L 240.00 689.71 L 330.00 660.50 L 420.00 576.18 L 510.00 378.44 L 600.00 156.16 L 690.00 347.59 L 780.00 359.10 L 870.00 353.95 L 960.00 360.47 L 1050.00 373.58"/>
+		<path d=" M 150.00 697.91 L 240.00 691.76 L 330.00 668.65 L 420.00 588.80 L 510.00 400.30 L 600.00 132.84 L 690.00 354.85 L 780.00 363.39 L 870.00 359.59 L 960.00 352.39 L 1050.00 385.05"/>
 	</g>
 	<g id="poloto_plot0" class="poloto_plot poloto_imgs poloto_line poloto0 poloto_stroke" fill="none" stroke="black">
-		<path d=" M 150.00 698.46 L 240.00 695.77 L 330.00 692.65 L 420.00 690.91 L 510.00 690.28 L 600.00 690.09 L 690.00 690.02 L 780.00 690.00 L 870.00 689.99 L 960.00 689.99 L 1050.00 689.98"/>
+		<path d=" M 150.00 698.38 L 240.00 695.65 L 330.00 692.37 L 420.00 690.56 L 510.00 689.89 L 600.00 689.70 L 690.00 689.63 L 780.00 689.60 L 870.00 689.59 L 960.00 689.58 L 1050.00 689.58"/>
 	</g>
 	<g class="poloto_legend poloto_imgs poloto_line poloto0 poloto_stroke"><line x1="1080" x2="1130" y1="81.25" y2="81.25"/></g>
 	<g class="poloto_legend poloto_imgs poloto_line poloto1 poloto_stroke"><line x1="1080" x2="1130" y1="131.25" y2="131.25"/></g>
@@ -75,39 +75,37 @@
 	<g class="poloto_legend poloto_imgs poloto_line poloto6 poloto_stroke"><line x1="1080" x2="1130" y1="381.25" y2="381.25"/></g>
 	<g class="poloto_legend poloto_imgs poloto_line poloto7 poloto_stroke"><line x1="1080" x2="1130" y1="431.25" y2="431.25"/></g>
 	<g class="poloto_legend poloto_imgs poloto_line poloto0 poloto_stroke"><line x1="1080" x2="1130" y1="481.25" y2="481.25"/></g>
-	<text class="poloto_legend poloto_text poloto_line poloto0" x="1075" y="100">GxHashLib128</text>
-	<text class="poloto_legend poloto_text poloto_line poloto1" x="1075" y="150">GxHash128 (async)</text>
+	<text class="poloto_legend poloto_text poloto_line poloto0" x="1075" y="100">GxHash128</text>
+	<text class="poloto_legend poloto_text poloto_line poloto1" x="1075" y="150">XXH128</text>
 	<text class="poloto_legend poloto_text poloto_line poloto2" x="1075" y="200">MurmurHash3</text>
-	<text class="poloto_legend poloto_text poloto_line poloto3" x="1075" y="250">MetroHash128</text>
-	<text class="poloto_legend poloto_text poloto_line poloto4" x="1075" y="300">XXH128</text>
-	<text class="poloto_legend poloto_text poloto_line poloto5" x="1075" y="350">CityHash128</text>
+	<text class="poloto_legend poloto_text poloto_line poloto3" x="1075" y="250">CityHash128</text>
+	<text class="poloto_legend poloto_text poloto_line poloto4" x="1075" y="300">MetroHash128</text>
+	<text class="poloto_legend poloto_text poloto_line poloto5" x="1075" y="350">GxHash128 (async)</text>
 	<text class="poloto_legend poloto_text poloto_line poloto6" x="1075" y="400">FarmHash128</text>
-	<text class="poloto_legend poloto_text poloto_line poloto7" x="1075" y="450">GxHash128</text>
+	<text class="poloto_legend poloto_text poloto_line poloto7" x="1075" y="450">GxHashLib128</text>
 	<text class="poloto_legend poloto_text poloto_line poloto8" x="1075" y="500">MD5</text>
 	<text class="poloto_text poloto_name poloto_title" x="600.00" y="37.50">128-bit hash with batch size of 16</text>
 	<text class="poloto_text poloto_name poloto_x" x="600.00" y="781.25">Payload Size</text>
 	<text class="poloto_text poloto_name poloto_y" x="37.50" y="400.00" transform="rotate(-90,37.50,400.00)">Throughput (MiB/s)</text>
 	<text class="poloto_text poloto_ticks poloto_y">
 		<tspan x="135.00" y="700.00">0</tspan>
-		<tspan x="135.00" y="626.14">5000</tspan>
-		<tspan x="135.00" y="552.27">10000</tspan>
-		<tspan x="135.00" y="478.41">15000</tspan>
-		<tspan x="135.00" y="404.54">20000</tspan>
-		<tspan x="135.00" y="330.68">25000</tspan>
-		<tspan x="135.00" y="256.82">30000</tspan>
-		<tspan x="135.00" y="182.95">35000</tspan>
-		<tspan x="135.00" y="109.09">40000</tspan>
+		<tspan x="135.00" y="623.12">5000</tspan>
+		<tspan x="135.00" y="546.23">10000</tspan>
+		<tspan x="135.00" y="469.35">15000</tspan>
+		<tspan x="135.00" y="392.46">20000</tspan>
+		<tspan x="135.00" y="315.58">25000</tspan>
+		<tspan x="135.00" y="238.70">30000</tspan>
+		<tspan x="135.00" y="161.81">35000</tspan>
 	</text>
 	<g class="poloto_imgs poloto_ticks poloto_y" stroke="black">
 		<line x1="150.00" x2="144.00" y1="700.00" y2="700.00"/>
-		<line x1="150.00" x2="144.00" y1="626.14" y2="626.14"/>
-		<line x1="150.00" x2="144.00" y1="552.27" y2="552.27"/>
-		<line x1="150.00" x2="144.00" y1="478.41" y2="478.41"/>
-		<line x1="150.00" x2="144.00" y1="404.54" y2="404.54"/>
-		<line x1="150.00" x2="144.00" y1="330.68" y2="330.68"/>
-		<line x1="150.00" x2="144.00" y1="256.82" y2="256.82"/>
-		<line x1="150.00" x2="144.00" y1="182.95" y2="182.95"/>
-		<line x1="150.00" x2="144.00" y1="109.09" y2="109.09"/>
+		<line x1="150.00" x2="144.00" y1="623.12" y2="623.12"/>
+		<line x1="150.00" x2="144.00" y1="546.23" y2="546.23"/>
+		<line x1="150.00" x2="144.00" y1="469.35" y2="469.35"/>
+		<line x1="150.00" x2="144.00" y1="392.46" y2="392.46"/>
+		<line x1="150.00" x2="144.00" y1="315.58" y2="315.58"/>
+		<line x1="150.00" x2="144.00" y1="238.70" y2="238.70"/>
+		<line x1="150.00" x2="144.00" y1="161.81" y2="161.81"/>
 	</g>
 	<text class="poloto_text poloto_ticks poloto_x">
 		<tspan x="150.00" y="730.00">256 B</tspan>
@@ -136,5 +134,5 @@
 		<line x1="1050.00" x2="1050.00" y1="700.00" y2="705.00"/>
 	</g>
 	<path class="poloto_imgs poloto_ticks poloto_x" stroke="black" d=" M 150.00 700.00 L 1050.00 700.00"/>
-	<path class="poloto_imgs poloto_ticks poloto_y" stroke="black" style="stroke-dasharray:7.3864093749999995;stroke-dashoffset:-0;" d=" M 150.00 700.00 L 150.00 100.00"/>
+	<path class="poloto_imgs poloto_ticks poloto_y" stroke="black" style="stroke-dasharray:7.688390625000001;stroke-dashoffset:-0;" d=" M 150.00 700.00 L 150.00 100.00"/>
 </svg>
