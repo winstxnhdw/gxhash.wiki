@@ -39,14 +39,14 @@
 	</style>
 	<circle r="1e5" class="poloto_background" fill="white"/>
 	<g id="poloto_plot0" class="poloto_plot poloto_imgs poloto_histo poloto0 poloto_fill">
-		<rect x="150.00" y="360.00" width="15.294494233807455" height="20"/>
-		<rect x="150.00" y="330.00" width="134.44323493808668" height="20"/>
-		<rect x="150.00" y="300.00" width="230.35123911370238" height="20"/>
-		<rect x="150.00" y="270.00" width="236.70243948773282" height="20"/>
-		<rect x="150.00" y="240.00" width="268.97058827662914" height="20"/>
-		<rect x="150.00" y="210.00" width="318.96726035324144" height="20"/>
-		<rect x="150.00" y="180.00" width="437.3948735367999" height="20"/>
-		<rect x="150.00" y="150.00" width="447.24214479523357" height="20"/>
+		<rect x="150.00" y="360.00" width="14.891298498616607" height="20"/>
+		<rect x="150.00" y="330.00" width="124.53856531753524" height="20"/>
+		<rect x="150.00" y="300.00" width="223.30145258219005" height="20"/>
+		<rect x="150.00" y="270.00" width="228.327127677563" height="20"/>
+		<rect x="150.00" y="240.00" width="260.29801934575283" height="20"/>
+		<rect x="150.00" y="210.00" width="304.8281888697156" height="20"/>
+		<rect x="150.00" y="180.00" width="418.63884458044436" height="20"/>
+		<rect x="150.00" y="150.00" width="429.55020395778433" height="20"/>
 		<rect x="150.00" y="120.00" width="500" height="20"/>
 	</g>
 	<text class="poloto_text poloto_name poloto_title" x="400.00" y="37.50">128-bit hash with 64KiB payload</text>
@@ -59,8 +59,8 @@
 		<tspan x="135.00" y="280.00">CityHash128</tspan>
 		<tspan x="135.00" y="250.00">MetroHash128</tspan>
 		<tspan x="135.00" y="220.00">XXH128</tspan>
-		<tspan x="135.00" y="190.00">GxHash128 (async)</tspan>
-		<tspan x="135.00" y="160.00">GxHashLib128</tspan>
+		<tspan x="135.00" y="190.00">GxHashLib128</tspan>
+		<tspan x="135.00" y="160.00">GxHash128 (async)</tspan>
 		<tspan x="135.00" y="130.00">GxHash128</tspan>
 	</text>
 	<g class="poloto_imgs poloto_ticks poloto_y" stroke="black">
@@ -76,25 +76,25 @@
 	</g>
 	<text class="poloto_text poloto_ticks poloto_x">
 		<tspan x="150.00" y="430.00">0</tspan>
-		<tspan x="265.55" y="430.00">5000</tspan>
-		<tspan x="381.11" y="430.00">10000</tspan>
-		<tspan x="496.66" y="430.00">15000</tspan>
-		<tspan x="612.21" y="430.00">20000</tspan>
+		<tspan x="262.39" y="430.00">5000</tspan>
+		<tspan x="374.78" y="430.00">10000</tspan>
+		<tspan x="487.17" y="430.00">15000</tspan>
+		<tspan x="599.57" y="430.00">20000</tspan>
 	</text>
 	<g class="poloto_imgs poloto_ticks poloto_x" stroke="black">
 		<line x1="150.00" x2="150.00" y1="400.00" y2="405.00"/>
-		<line x1="265.55" x2="265.55" y1="400.00" y2="405.00"/>
-		<line x1="381.11" x2="381.11" y1="400.00" y2="405.00"/>
-		<line x1="496.66" x2="496.66" y1="400.00" y2="405.00"/>
-		<line x1="612.21" x2="612.21" y1="400.00" y2="405.00"/>
+		<line x1="262.39" x2="262.39" y1="400.00" y2="405.00"/>
+		<line x1="374.78" x2="374.78" y1="400.00" y2="405.00"/>
+		<line x1="487.17" x2="487.17" y1="400.00" y2="405.00"/>
+		<line x1="599.57" x2="599.57" y1="400.00" y2="405.00"/>
 	</g>
 	<g class="poloto_grid poloto_x" stroke="black">
 		<line x1="150.00" x2="150.00" y1="400.00" y2="100.00"/>
-		<line x1="265.55" x2="265.55" y1="400.00" y2="100.00"/>
-		<line x1="381.11" x2="381.11" y1="400.00" y2="100.00"/>
-		<line x1="496.66" x2="496.66" y1="400.00" y2="100.00"/>
-		<line x1="612.21" x2="612.21" y1="400.00" y2="100.00"/>
+		<line x1="262.39" x2="262.39" y1="400.00" y2="100.00"/>
+		<line x1="374.78" x2="374.78" y1="400.00" y2="100.00"/>
+		<line x1="487.17" x2="487.17" y1="400.00" y2="100.00"/>
+		<line x1="599.57" x2="599.57" y1="400.00" y2="100.00"/>
 	</g>
-	<path class="poloto_imgs poloto_ticks poloto_x" stroke="black" style="stroke-dasharray:11.55532075471698;stroke-dashoffset:-0;" d=" M 150.00 400.00 L 650.00 400.00"/>
+	<path class="poloto_imgs poloto_ticks poloto_x" stroke="black" style="stroke-dasharray:11.239137254901962;stroke-dashoffset:-0;" d=" M 150.00 400.00 L 650.00 400.00"/>
 	<path class="poloto_imgs poloto_ticks poloto_y" stroke="black" d=" M 150.00 400.00 L 150.00 100.00"/>
 </svg>

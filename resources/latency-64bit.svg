@@ -40,13 +40,13 @@
 	<circle r="1e5" class="poloto_background" fill="white"/>
 	<g id="poloto_plot0" class="poloto_plot poloto_imgs poloto_histo poloto0 poloto_fill">
 		<rect x="150.00" y="356.67" width="500" height="20"/>
-		<rect x="150.00" y="323.33" width="492.2145942766747" height="20"/>
-		<rect x="150.00" y="290.00" width="460.4941469904959" height="20"/>
-		<rect x="150.00" y="256.67" width="419.69700042590307" height="20"/>
-		<rect x="150.00" y="223.33" width="406.14571015499314" height="20"/>
-		<rect x="150.00" y="190.00" width="401.87720556918896" height="20"/>
-		<rect x="150.00" y="156.67" width="395.6851968280366" height="20"/>
-		<rect x="150.00" y="123.33" width="393.35371928396967" height="20"/>
+		<rect x="150.00" y="323.33" width="473.98893885155235" height="20"/>
+		<rect x="150.00" y="290.00" width="448.8687073867793" height="20"/>
+		<rect x="150.00" y="256.67" width="392.3124560443465" height="20"/>
+		<rect x="150.00" y="223.33" width="383.84666312267734" height="20"/>
+		<rect x="150.00" y="190.00" width="379.8912079536119" height="20"/>
+		<rect x="150.00" y="156.67" width="379.761219652559" height="20"/>
+		<rect x="150.00" y="123.33" width="379.69781800801786" height="20"/>
 	</g>
 	<text class="poloto_text poloto_name poloto_title" x="400.00" y="37.50">64-bit hash with 4-byte payload</text>
 	<text class="poloto_text poloto_name poloto_x" x="400.00" y="481.25">Latency (μs)</text>
@@ -56,10 +56,10 @@
 		<tspan x="135.00" y="333.33">GxHash64 (async)</tspan>
 		<tspan x="135.00" y="300.00">XXH3</tspan>
 		<tspan x="135.00" y="266.67">StringZilla</tspan>
-		<tspan x="135.00" y="233.33">FarmHash64</tspan>
-		<tspan x="135.00" y="200.00">CityHash64</tspan>
-		<tspan x="135.00" y="166.67">GxHash64</tspan>
-		<tspan x="135.00" y="133.33">MetroHash64</tspan>
+		<tspan x="135.00" y="233.33">CityHash64</tspan>
+		<tspan x="135.00" y="200.00">FarmHash64</tspan>
+		<tspan x="135.00" y="166.67">MetroHash64</tspan>
+		<tspan x="135.00" y="133.33">GxHash64</tspan>
 	</text>
 	<g class="poloto_imgs poloto_ticks poloto_y" stroke="black">
 		<line x1="150.00" x2="144.00" y1="366.67" y2="366.67"/>
@@ -73,22 +73,25 @@
 	</g>
 	<text class="poloto_text poloto_ticks poloto_x">
 		<tspan x="150.00" y="430.00">0.0</tspan>
-		<tspan x="279.29" y="430.00">0.5</tspan>
-		<tspan x="408.58" y="430.00">1.0</tspan>
-		<tspan x="537.88" y="430.00">1.5</tspan>
+		<tspan x="274.36" y="430.00">0.5</tspan>
+		<tspan x="398.73" y="430.00">1.0</tspan>
+		<tspan x="523.09" y="430.00">1.5</tspan>
+		<tspan x="647.46" y="430.00">2.0</tspan>
 	</text>
 	<g class="poloto_imgs poloto_ticks poloto_x" stroke="black">
 		<line x1="150.00" x2="150.00" y1="400.00" y2="405.00"/>
-		<line x1="279.29" x2="279.29" y1="400.00" y2="405.00"/>
-		<line x1="408.58" x2="408.58" y1="400.00" y2="405.00"/>
-		<line x1="537.88" x2="537.88" y1="400.00" y2="405.00"/>
+		<line x1="274.36" x2="274.36" y1="400.00" y2="405.00"/>
+		<line x1="398.73" x2="398.73" y1="400.00" y2="405.00"/>
+		<line x1="523.09" x2="523.09" y1="400.00" y2="405.00"/>
+		<line x1="647.46" x2="647.46" y1="400.00" y2="405.00"/>
 	</g>
 	<g class="poloto_grid poloto_x" stroke="black">
 		<line x1="150.00" x2="150.00" y1="400.00" y2="100.00"/>
-		<line x1="279.29" x2="279.29" y1="400.00" y2="100.00"/>
-		<line x1="408.58" x2="408.58" y1="400.00" y2="100.00"/>
-		<line x1="537.88" x2="537.88" y1="400.00" y2="100.00"/>
+		<line x1="274.36" x2="274.36" y1="400.00" y2="100.00"/>
+		<line x1="398.73" x2="398.73" y1="400.00" y2="100.00"/>
+		<line x1="523.09" x2="523.09" y1="400.00" y2="100.00"/>
+		<line x1="647.46" x2="647.46" y1="400.00" y2="100.00"/>
 	</g>
-	<path class="poloto_imgs poloto_ticks poloto_x" stroke="black" style="stroke-dasharray:12.929198693897419;stroke-dashoffset:-0;" d=" M 150.00 400.00 L 650.00 400.00"/>
+	<path class="poloto_imgs poloto_ticks poloto_x" stroke="black" style="stroke-dasharray:12.436476429219379;stroke-dashoffset:-0;" d=" M 150.00 400.00 L 650.00 400.00"/>
 	<path class="poloto_imgs poloto_ticks poloto_y" stroke="black" d=" M 150.00 400.00 L 150.00 100.00"/>
 </svg>
